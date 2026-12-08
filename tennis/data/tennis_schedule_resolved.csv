@@ -1,3 +1,7 @@
 Date,Time,Tournament,Player 1,Player 2,player_id,opponent_id,Tour,Surface
 2026-12-06,Final,Open Angers Loire Trélazé,Clara Burel,Aliona Falei,wta_15,wta_356,WTA,
 2026-12-06,Final,Quito Open,Ipek Oz,Darja Semenistaja,wta_523,wta_97,WTA,
+2026-12-09,13:00,Next Gen ATP Finals,Moise Kouame,Pierluigi Basile,atp_9040,atp_684,ATP,Hard
+2026-12-09,14:30,Next Gen ATP Finals,Rei Sakamoto,Jan Kumstat,atp_173,atp_124,ATP,Hard
+2026-12-09,18:30,Next Gen ATP Finals,Federico Cina,Darwin Blanch,atp_224,atp_446,ATP,Hard
+2026-12-09,20:00,Next Gen ATP Finals,Martin Landaluce,Joel Josef Schwaerzler,atp_158,atp_9030,ATP,Hard
