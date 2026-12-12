@@ -1,5 +1,3 @@
 Date,Time,Tournament,Player 1,Player 2,player_id,opponent_id,Tour,Surface
-2026-12-11,Live,Next Gen ATP Finals,Martin Landaluce,Federico Cina,atp_383,atp_224,ATP,Hard
-2026-12-11,20:00,Next Gen ATP Finals,Darwin Blanch,Joel Josef Schwaerzler,atp_446,atp_9030,ATP,Hard
-2026-12-11,Final,Next Gen ATP Finals,Moise Kouame,Rei Sakamoto,atp_9040,atp_173,ATP,Hard
-2026-12-11,Final,Next Gen ATP Finals,Jan Kumstat,Pierluigi Basile,atp_124,atp_684,ATP,Hard
+2026-12-12,18:00,Next Gen ATP Finals,Martin Landaluce,Rei Sakamoto,atp_158,atp_173,ATP,Hard
+2026-12-12,19:30,Next Gen ATP Finals,Jan Kumstat,Darwin Blanch,atp_124,atp_446,ATP,Hard
