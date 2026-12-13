@@ -1,3 +1,12 @@
 Date,Time,Tournament,Player 1,Player 2,player_id,opponent_id,Tour,Surface
-2026-12-12,Final,Next Gen ATP Finals,Martin Landaluce,Rei Sakamoto,atp_158,atp_173,ATP,Hard
-2026-12-12,Final,Next Gen ATP Finals,Jan Kumstat,Darwin Blanch,atp_124,atp_446,ATP,Hard
+2026-12-13,Final,Next Gen ATP Finals,Martin Landaluce,Darwin Blanch,atp_383,atp_446,ATP,Hard
+2026-12-13,Final,Open BLS de Limoges,Diana Martynov,Tina Nadine Smith,wta_21,atp_141,WTA,
+2026-12-13,Final,Open BLS de Limoges,Aneta Laboutkova,Ekaterina Kazionova,wta_426,wta_394,WTA,
+2026-12-13,Final,Open BLS de Limoges,Mina Hodzic,Liv Boulard,wta_471,wta_9100,WTA,
+2026-12-13,Final,Open BLS de Limoges,Aneta Kucmova,Min Liu,wta_426,wta_213,WTA,
+2026-12-14,10:30,Open BLS de Limoges,Emma Lene,Maria Timofeeva,wta_25,wta_54,WTA,
+2026-12-14,12:00,Open BLS de Limoges,Jenny Lim,Lucrezia Stefanini,wta_366,wta_136,WTA,
+2026-12-14,13:30,Open BLS de Limoges,Joanna Garland,Lucie Nguyen Tan,wta_125,wta_229,WTA,
+2026-12-14,15:00,Open BLS de Limoges,Mariam Bolkvadze,Liv Boulard,wta_388,wta_9101,WTA,
+2026-12-14,16:30,Open BLS de Limoges,Lisa Pigato,Aneta Laboutkova,wta_193,wta_426,WTA,
+2026-12-14,18:00,Open BLS de Limoges,Berfu Cengiz,Aneta Kucmova,wta_480,wta_426,WTA,
