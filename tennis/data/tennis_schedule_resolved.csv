@@ -1,46 +1,38 @@
 Date,Time,Tournament,Player 1,Player 2,player_id,opponent_id,Tour,Surface
-2027-01-01,22:00,ASB Classic,Mary Stoiana,Ekaterine Gorgodze,wta_185,wta_167,WTA,Hard
-2027-01-01,22:00,ASB Classic,Anna-Lena Friedsam,Anna Siskova,wta_204,wta_227,WTA,Hard
-2027-01-01,22:00,ASB Classic,Guiomar Maristany Zuleta De Reales,Elyse Tse,wta_165,wta_928,WTA,Hard
-2027-01-01,23:30,ASB Classic,Elizabeth Mandlik,Veronika Erjavec,wta_168,wta_112,WTA,Hard
-2027-01-01,23:30,ASB Classic,Julia Grabher,Yeonwoo Ku,wta_80,wta_188,WTA,Hard
-2027-01-01,23:30,ASB Classic,Irene Burillo,Mai Hontama,wta_249,wta_220,WTA,Hard
-2027-01-01,01:00,ASB Classic,Robin Montgomery,Nadia Podoroska,wta_293,wta_9006,WTA,Hard
-2027-01-01,01:00,ASB Classic,Oksana Selekhmeteva,Monique Barry,wta_74,wta_9055,WTA,Hard
-2027-01-01,01:00,ASB Classic,Caroline Dolehide,Ayla Aksu Kahraman,wta_121,wta_9100,WTA,Hard
+2027-01-01,Live,ASB Classic,Oksana Selekhmeteva,Monique Barry,wta_74,wta_9055,WTA,Hard
+2027-01-01,Live,ASB Classic,Caroline Dolehide,Ayla Aksu Kahraman,wta_121,wta_9100,WTA,Hard
+2027-01-01,Live,ASB Classic,Robin Montgomery,Nadia Podoroska,wta_293,wta_9006,WTA,Hard
 2027-01-01,02:30,ASB Classic,Lisa Pigato,Sara Sorribes Tormo,wta_193,wta_451,WTA,Hard
-2027-01-01,02:30,ASB Classic,Aishi Das,Gabriela Knutson,wta_9101,wta_184,ATP,Hard
+2027-01-01,02:30,ASB Classic,Aishi Das,Dalila Jakupovic,wta_9101,wta_385,ATP,Hard
 2027-01-01,02:30,ASB Classic,Justina Mikulskyte,Emiliana Arango,wta_247,wta_58,WTA,Hard
-2027-01-01,00:00,Brisbane International presented by ANZ,Olivia Gadecki,Noma Noha Akugue,wta_179,wta_255,WTA,
-2027-01-01,00:00,Brisbane International presented by ANZ,Aliaksandra Sasnovich,Lizette Cabrera,wta_113,wta_274,WTA,
-2027-01-01,01:30,Brisbane International presented by ANZ,Rebecca Sramkova,Lucia Bronzetti,wta_102,wta_138,WTA,
-2027-01-01,01:30,Brisbane International presented by ANZ,Irina-Camelia Begu-Crivoi,Kayla Day,wta_9102,wta_194,ATP,
-2027-01-01,03:00,Brisbane International presented by ANZ,Maria Timofeeva,Jil Teichmann,wta_54,wta_175,WTA,
-2027-01-01,03:00,Brisbane International presented by ANZ,Zhang Shuai,Elizara Yaneva,wta_85,wta_228,WTA,
+2027-01-01,Final,ASB Classic,Julia Grabher,Yeonwoo Ku,wta_80,wta_188,WTA,Hard
+2027-01-01,Final,ASB Classic,Elizabeth Mandlik,Veronika Erjavec,wta_168,wta_112,WTA,Hard
+2027-01-01,Final,ASB Classic,Irene Burillo,Mai Hontama,wta_249,wta_220,WTA,Hard
+2027-01-01,Final,ASB Classic,Mary Stoiana,Ekaterine Gorgodze,wta_185,wta_167,WTA,Hard
+2027-01-01,Final,ASB Classic,Anna-Lena Friedsam,Anna Siskova,wta_204,wta_227,WTA,Hard
+2027-01-01,Final,ASB Classic,Guiomar Maristany Zuleta De Reales,Elyse Tse,wta_165,wta_928,WTA,Hard
 2027-01-01,00:00,Brisbane International presented by ANZ,Toby Samuel,Stefano Travaglia,atp_241,atp_164,ATP,
 2027-01-01,00:00,Brisbane International presented by ANZ,Marco Trungelliti,Max Purcell,atp_131,atp_454,ATP,
 2027-01-01,00:00,Brisbane International presented by ANZ,SoonWoo Kwon,Henrique Rocha,atp_334,atp_170,ATP,
 2027-01-01,01:30,Brisbane International presented by ANZ,Jacob Fearnley,Alexandre Muller,atp_84,atp_50,ATP,
 2027-01-01,01:30,Brisbane International presented by ANZ,Zachary Svajda,Grigor Dimitrov,atp_106,atp_42,ATP,
-2027-01-01,01:30,Brisbane International presented by ANZ,Cruz Hewitt,Bu Yunchaokete,atp_670,atp_147,ATP,
+2027-01-01,01:30,Brisbane International presented by ANZ,Cruz Hewitt,Bu Yunchaokete,wta_641,atp_162,WTA,
 2027-01-01,03:00,Brisbane International presented by ANZ,Dane Sweeny,Lloyd Harris,atp_134,atp_179,ATP,
 2027-01-01,03:00,Brisbane International presented by ANZ,Aidan Mayo,Benjamin Bonzi,atp_384,atp_123,ATP,
 2027-01-01,04:30,Brisbane International presented by ANZ,Borna Gojo,Otto Virtanen,atp_235,atp_128,ATP,
 2027-01-01,04:30,Brisbane International presented by ANZ,Sho Shimabukuro,Nishesh Basavareddy,atp_135,atp_190,ATP,
-2027-01-01,04:30,Brisbane International presented by ANZ,Ethan Quinn,Casey Hoole,atp_70,atp_9103,ATP,
+2027-01-01,04:30,Brisbane International presented by ANZ,Ethan Quinn,Casey Hoole,atp_70,atp_9102,ATP,
 2027-01-01,04:30,Brisbane International presented by ANZ,Titouan Droguet,Philip Sekulic,atp_119,atp_311,ATP,
-2027-01-01,23:30,United Cup,Diane Parry,Emma Raducanu,wta_107,wta_25,WTA,Hard
-2027-01-01,01:00,United Cup,Arthur Fils,Arthur Fery,atp_40,atp_156,ATP,Hard
+2027-01-01,Live,Brisbane International presented by ANZ,Olivia Gadecki,Noma Noha Akugue,wta_179,wta_255,WTA,
+2027-01-01,01:50,Brisbane International presented by ANZ,Rebecca Sramkova,Lucia Bronzetti,wta_102,wta_138,WTA,
+2027-01-01,01:50,Brisbane International presented by ANZ,Irina-Camelia Begu-Crivoi,Kayla Day,wta_9103,wta_194,ATP,
+2027-01-01,03:00,Brisbane International presented by ANZ,Maria Timofeeva,Jil Teichmann,wta_154,wta_175,WTA,
+2027-01-01,03:00,Brisbane International presented by ANZ,Zhang Shuai,Elizara Yaneva,wta_85,wta_228,WTA,
+2027-01-01,Final,Brisbane International presented by ANZ,Aliaksandra Sasnovich,Lizette Cabrera,wta_113,wta_274,WTA,
+2027-01-01,01:50,United Cup,Geoffrey Blancaneaux,Arthur Fery,atp_265,atp_156,ATP,Hard
 2027-01-01,02:00,United Cup,Elisabetta Cocciaretto,Clara Tauson,wta_40,wta_15,WTA,Hard
 2027-01-01,03:30,United Cup,Flavio Cobolli,Holger Rune,atp_20,atp_18,ATP,Hard
-2027-01-01,06:30,United Cup,Laura Samson,Maria Sakkari,wta_212,wta_54,WTA,Hard
+2027-01-01,06:30,United Cup,Laura Samson,Maria Sakkari,wta_212,wta_33,WTA,Hard
+2027-01-01,Final,United Cup,Diane Parry,Emma Raducanu,wta_107,wta_25,WTA,Hard
 2027-01-01,Final,United Cup,Hubert Hurkacz,Jerome Kym,atp_71,atp_195,ATP,Hard
 2027-01-01,Final,United Cup,Maja Chwalinska,Belinda Bencic,wta_126,wta_12,WTA,Hard
-2027-01-02,08:00,United Cup,Jiri Lehecka,Stefanos Tsitsipas,atp_21,atp_32,ATP,Hard
-2027-01-02,09:00,United Cup,Coco Gauff,Yulia Putintseva,wta_4,wta_77,WTA,Hard
-2027-01-02,10:30,United Cup,Ben Shelton,Aleksandr Shevchenko,atp_9,atp_79,ATP,Hard
-2027-01-02,23:30,United Cup,Alexander Blockx,Tomas Martin Etcheverry,atp_104,atp_53,ATP,Hard
-2027-01-02,01:00,United Cup,Elise Mertens,Solana Sierra,wta_22,wta_64,WTA,Hard
-2027-01-02,02:00,United Cup,Yannick Hanfmann,Jerome Kym,atp_90,atp_195,ATP,Hard
-2027-01-02,03:30,United Cup,Tamara Korpatsch,Belinda Bencic,wta_106,wta_12,WTA,Hard
-2027-01-02,06:30,United Cup,Talia Gibson,Emma Raducanu,wta_111,wta_25,WTA,Hard

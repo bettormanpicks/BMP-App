@@ -1,22 +1,16 @@
 Date,Time,Tournament,Player 1,Player 2
-2027-01-01,22:00,ASB Classic,Mary Stoiana,Ekaterine Gorgodze
-2027-01-01,22:00,ASB Classic,Anna-Lena Friedsam,Anna Siskova
-2027-01-01,22:00,ASB Classic,Guiomar Maristany Zuleta De Reales,Elyse Tse
-2027-01-01,23:30,ASB Classic,Elizabeth Mandlik,Veronika Erjavec
-2027-01-01,23:30,ASB Classic,Julia Grabher,Yeonwoo Ku
-2027-01-01,23:30,ASB Classic,Irene Burillo,Mai Hontama
-2027-01-01,01:00,ASB Classic,Robin Montgomery,Nadia Podoroska
-2027-01-01,01:00,ASB Classic,Oksana Selekhmeteva,Monique Barry
-2027-01-01,01:00,ASB Classic,Caroline Dolehide,Ayla Aksu Kahraman
+2027-01-01,Live,ASB Classic,Oksana Selekhmeteva,Monique Barry
+2027-01-01,Live,ASB Classic,Caroline Dolehide,Ayla Aksu Kahraman
+2027-01-01,Live,ASB Classic,Robin Montgomery,Nadia Podoroska
 2027-01-01,02:30,ASB Classic,Lisa Pigato,Sara Sorribes Tormo
-2027-01-01,02:30,ASB Classic,Aishi Das,Gabriela Knutson
+2027-01-01,02:30,ASB Classic,Aishi Das,Dalila Jakupovic
 2027-01-01,02:30,ASB Classic,Justina Mikulskyte,Emiliana Arango
-2027-01-01,00:00,Brisbane International presented by ANZ,Olivia Gadecki,Noma Noha Akugue
-2027-01-01,00:00,Brisbane International presented by ANZ,Aliaksandra Sasnovich,Lizette Cabrera
-2027-01-01,01:30,Brisbane International presented by ANZ,Rebecca Sramkova,Lucia Bronzetti
-2027-01-01,01:30,Brisbane International presented by ANZ,Irina-Camelia Begu-Crivoi,Kayla Day
-2027-01-01,03:00,Brisbane International presented by ANZ,Maria Timofeeva,Jil Teichmann
-2027-01-01,03:00,Brisbane International presented by ANZ,Zhang Shuai,Elizara Yaneva
+2027-01-01,Final,ASB Classic,Julia Grabher,Yeonwoo Ku
+2027-01-01,Final,ASB Classic,Elizabeth Mandlik,Veronika Erjavec
+2027-01-01,Final,ASB Classic,Irene Burillo,Mai Hontama
+2027-01-01,Final,ASB Classic,Mary Stoiana,Ekaterine Gorgodze
+2027-01-01,Final,ASB Classic,Anna-Lena Friedsam,Anna Siskova
+2027-01-01,Final,ASB Classic,Guiomar Maristany Zuleta De Reales,Elyse Tse
 2027-01-01,00:00,Brisbane International presented by ANZ,Toby Samuel,Stefano Travaglia
 2027-01-01,00:00,Brisbane International presented by ANZ,Marco Trungelliti,Max Purcell
 2027-01-01,00:00,Brisbane International presented by ANZ,SoonWoo Kwon,Henrique Rocha
@@ -29,18 +23,53 @@ Date,Time,Tournament,Player 1,Player 2
 2027-01-01,04:30,Brisbane International presented by ANZ,Sho Shimabukuro,Nishesh Basavareddy
 2027-01-01,04:30,Brisbane International presented by ANZ,Ethan Quinn,Casey Hoole
 2027-01-01,04:30,Brisbane International presented by ANZ,Titouan Droguet,Philip Sekulic
-2027-01-01,23:30,United Cup,Diane Parry,Emma Raducanu
-2027-01-01,01:00,United Cup,Arthur Fils,Arthur Fery
+2027-01-01,Live,Brisbane International presented by ANZ,Olivia Gadecki,Noma Noha Akugue
+2027-01-01,01:50,Brisbane International presented by ANZ,Rebecca Sramkova,Lucia Bronzetti
+2027-01-01,01:50,Brisbane International presented by ANZ,Irina-Camelia Begu-Crivoi,Kayla Day
+2027-01-01,03:00,Brisbane International presented by ANZ,Maria Timofeeva,Jil Teichmann
+2027-01-01,03:00,Brisbane International presented by ANZ,Zhang Shuai,Elizara Yaneva
+2027-01-01,Final,Brisbane International presented by ANZ,Aliaksandra Sasnovich,Lizette Cabrera
+2027-01-01,01:50,United Cup,Geoffrey Blancaneaux,Arthur Fery
 2027-01-01,02:00,United Cup,Elisabetta Cocciaretto,Clara Tauson
 2027-01-01,03:30,United Cup,Flavio Cobolli,Holger Rune
 2027-01-01,06:30,United Cup,Laura Samson,Maria Sakkari
+2027-01-01,Final,United Cup,Diane Parry,Emma Raducanu
 2027-01-01,Final,United Cup,Hubert Hurkacz,Jerome Kym
 2027-01-01,Final,United Cup,Maja Chwalinska,Belinda Bencic
-2027-01-02,08:00,United Cup,Jiri Lehecka,Stefanos Tsitsipas
-2027-01-02,09:00,United Cup,Coco Gauff,Yulia Putintseva
-2027-01-02,10:30,United Cup,Ben Shelton,Aleksandr Shevchenko
-2027-01-02,23:30,United Cup,Alexander Blockx,Tomas Martin Etcheverry
-2027-01-02,01:00,United Cup,Elise Mertens,Solana Sierra
-2027-01-02,02:00,United Cup,Yannick Hanfmann,Jerome Kym
-2027-01-02,03:30,United Cup,Tamara Korpatsch,Belinda Bencic
-2027-01-02,06:30,United Cup,Talia Gibson,Emma Raducanu
+2027-01-01,Live,ASB Classic,Oksana Selekhmeteva,Monique Barry
+2027-01-01,Live,ASB Classic,Caroline Dolehide,Ayla Aksu Kahraman
+2027-01-01,Live,ASB Classic,Robin Montgomery,Nadia Podoroska
+2027-01-01,02:30,ASB Classic,Lisa Pigato,Sara Sorribes Tormo
+2027-01-01,02:30,ASB Classic,Aishi Das,Dalila Jakupovic
+2027-01-01,02:30,ASB Classic,Justina Mikulskyte,Emiliana Arango
+2027-01-01,Final,ASB Classic,Julia Grabher,Yeonwoo Ku
+2027-01-01,Final,ASB Classic,Elizabeth Mandlik,Veronika Erjavec
+2027-01-01,Final,ASB Classic,Irene Burillo,Mai Hontama
+2027-01-01,Final,ASB Classic,Mary Stoiana,Ekaterine Gorgodze
+2027-01-01,Final,ASB Classic,Anna-Lena Friedsam,Anna Siskova
+2027-01-01,Final,ASB Classic,Guiomar Maristany Zuleta De Reales,Elyse Tse
+2027-01-01,00:00,Brisbane International presented by ANZ,Toby Samuel,Stefano Travaglia
+2027-01-01,00:00,Brisbane International presented by ANZ,Marco Trungelliti,Max Purcell
+2027-01-01,00:00,Brisbane International presented by ANZ,SoonWoo Kwon,Henrique Rocha
+2027-01-01,01:30,Brisbane International presented by ANZ,Jacob Fearnley,Alexandre Muller
+2027-01-01,01:30,Brisbane International presented by ANZ,Zachary Svajda,Grigor Dimitrov
+2027-01-01,01:30,Brisbane International presented by ANZ,Cruz Hewitt,Bu Yunchaokete
+2027-01-01,03:00,Brisbane International presented by ANZ,Dane Sweeny,Lloyd Harris
+2027-01-01,03:00,Brisbane International presented by ANZ,Aidan Mayo,Benjamin Bonzi
+2027-01-01,04:30,Brisbane International presented by ANZ,Borna Gojo,Otto Virtanen
+2027-01-01,04:30,Brisbane International presented by ANZ,Sho Shimabukuro,Nishesh Basavareddy
+2027-01-01,04:30,Brisbane International presented by ANZ,Ethan Quinn,Casey Hoole
+2027-01-01,04:30,Brisbane International presented by ANZ,Titouan Droguet,Philip Sekulic
+2027-01-01,Live,Brisbane International presented by ANZ,Olivia Gadecki,Noma Noha Akugue
+2027-01-01,01:50,Brisbane International presented by ANZ,Rebecca Sramkova,Lucia Bronzetti
+2027-01-01,01:50,Brisbane International presented by ANZ,Irina-Camelia Begu-Crivoi,Kayla Day
+2027-01-01,03:00,Brisbane International presented by ANZ,Maria Timofeeva,Jil Teichmann
+2027-01-01,03:00,Brisbane International presented by ANZ,Zhang Shuai,Elizara Yaneva
+2027-01-01,Final,Brisbane International presented by ANZ,Aliaksandra Sasnovich,Lizette Cabrera
+2027-01-01,01:50,United Cup,Geoffrey Blancaneaux,Arthur Fery
+2027-01-01,02:00,United Cup,Elisabetta Cocciaretto,Clara Tauson
+2027-01-01,03:30,United Cup,Flavio Cobolli,Holger Rune
+2027-01-01,06:30,United Cup,Laura Samson,Maria Sakkari
+2027-01-01,Final,United Cup,Diane Parry,Emma Raducanu
+2027-01-01,Final,United Cup,Hubert Hurkacz,Jerome Kym
+2027-01-01,Final,United Cup,Maja Chwalinska,Belinda Bencic
